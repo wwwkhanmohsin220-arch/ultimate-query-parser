@@ -1,0 +1,17 @@
+{
+  "brands": [
+    "iphone", "samsung", "huawei", "nokia", "xiaomi", "oneplus",
+    "macbook", "dell", "hp", "lenovo", "asus", "acer"
+  ],
+  "technologies": [
+    "ai", "ml", "python", "java", "javascript", "react", "nodejs",
+    "docker", "kubernetes", "aws", "azure", "linux", "windows", "macos","url"
+  ],
+  "locations": [
+    "lahore", "karachi", "islamabad", "new york", "london", "tokyo",
+    "paris", "dubai", "berlin", "toronto", "sydney", "singapore"
+  ],
+  "keywords": [
+    "usd", "pkr", "gbp", "eur", "km", "kg", "cm", "ml", "covid", "usa", "uk","with","in"
+  ]
+}

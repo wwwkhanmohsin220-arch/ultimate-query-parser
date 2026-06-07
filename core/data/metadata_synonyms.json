@@ -1,0 +1,27 @@
+{
+  "job_search": {
+    "title": ["designation", "role", "position", "job_title", "header","post", "appointment", "occupation", "function", "career"],
+    "salary": ["wage", "income", "pay", "compensation", "earnings", "remuneration", "stipend", "package", "paycheck", "salary_range"],
+    "company": ["organization", "employer", "firm", "corporation", "business", "enterprise", "company_name", "institution", "agency", "establishment"],
+    "link":["link","url","webpage","website"]
+  },
+  "ecommerce": {
+    "price": ["cost", "amount", "rate", "value", "charge", "fee", "listing_price", "pricing", "retail_price"],
+    "discount": ["offer", "sale", "deal", "rebate", "markdown", "special_offer", "promotion", "price_cut", "voucher"],
+    "product": ["item", "goods", "article", "merchandise", "commodity", "object", "thing", "device", "equipment", "product_name"]
+  },
+  "weather_check": {
+    "temperature": ["temp", "heat", "cold", "degrees", "weather_temp", "climate"],
+    "forecast": ["prediction", "outlook", "weather_report", "weather_forecast", "future_weather", "weather_update"],
+    "humidity": ["moisture", "dampness", "air_moisture", "humidity_level"]
+  },
+  "time_query": {
+    "current_time": ["time_now", "local_time", "clock", "present_time", "system_time"],
+    "timezone": ["tz", "time_zone", "region_time", "gmt_offset"]
+  },
+  "price_search": {
+    "item_price": ["cost", "value", "amount", "rate", "pricing", "retail_price", "list_price", "price_tag"],
+    "discount": ["offer", "sale", "deal", "promotion", "markdown", "rebate"],
+    "brand": ["manufacturer", "make", "label", "brand_name", "company"]
+  }
+}

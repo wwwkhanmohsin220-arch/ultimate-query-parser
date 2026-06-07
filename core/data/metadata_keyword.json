@@ -1,0 +1,28 @@
+{
+  "job_search": [
+    "job_title", "location", "company", "salary_range", "experience_level",
+    "job_type", "header", "link", "url", "title", "company_name",
+    "date_posted", "job_description","location"
+  ],
+  "price_search": [
+    "product_name", "brand", "category", "price_range", "discount",
+    "availability", "seller", "rating", "review_count"
+  ],
+  "weather_check": [
+    "location", "date", "time", "weather_condition", "temperature_range",
+    "humidity", "forecast_type"
+  ],
+  "news_articles": [
+    "topic", "location", "date_range", "source", "author", "headline",
+    "keywords", "summary"
+  ],
+  "time_query": [
+    "location", "timezone", "date", "event", "clock_type"
+  ],
+  "general_query": [
+    "subject", "context", "keywords"
+  ],
+  "other": [
+    "subject", "context", "keywords"
+  ]
+}

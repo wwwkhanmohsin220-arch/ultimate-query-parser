@@ -1,0 +1,253 @@
+{
+  "weather_check": [
+    "tell me the weather forecast for tomorrow",
+    "get weather forecast and temperature for tomorrow in london"
+  ],
+  "developer": {
+    "count": 2,
+    "last_used": "2025-10-25T18:21:21.408126",
+    "originals": [
+      "develper"
+    ]
+  },
+  "jobs": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.352092",
+    "originals": [
+      "jobs"
+    ]
+  },
+  "humidity": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642061"
+  },
+  "employment": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642100"
+  },
+  "url": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642113"
+  },
+  "manager": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642123"
+  },
+  "iphone": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642132"
+  },
+  "wind": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642142"
+  },
+  "data": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642150"
+  },
+  "laptop": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642158"
+  },
+  "explanation": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642167"
+  },
+  "climate": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642178"
+  },
+  "heat": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642187"
+  },
+  "designer": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642195"
+  },
+  "rain": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642203"
+  },
+  "hiring": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642211"
+  },
+  "unknown": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642219"
+  },
+  "job": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642227"
+  },
+  "context": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642245"
+  },
+  "expensive": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642253"
+  },
+  "press": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642261"
+  },
+  "organization": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642271"
+  },
+  "affordable": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642278"
+  },
+  "cost": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642286"
+  },
+  "event": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642293"
+  },
+  "update": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642300"
+  },
+  "summary": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642307"
+  },
+  "article": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642315"
+  },
+  "temperature": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642322"
+  },
+  "shop": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642329"
+  },
+  "company": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642337"
+  },
+  "date": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642344"
+  },
+  "discount": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642351"
+  },
+  "cheap": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642358"
+  },
+  "budget": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642366"
+  },
+  "engineer": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642373"
+  },
+  "insights": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642380"
+  },
+  "internship": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642387"
+  },
+  "vacancy": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642394"
+  },
+  "salary": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642402"
+  },
+  "headline": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642409"
+  },
+  "position": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642416"
+  },
+  "facts": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642426"
+  },
+  "role": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642433"
+  },
+  "career": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642439"
+  },
+  "recruitment": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642453"
+  },
+  "journalism": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642460"
+  },
+  "buy": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642467"
+  },
+  "sale": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642474"
+  },
+  "breaking": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642481"
+  },
+  "premium": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642488"
+  },
+  "price": {
+    "count": 2,
+    "last_used": "2025-10-25T18:21:18.104009"
+  },
+  "meeting": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642501"
+  },
+  "store": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642507"
+  },
+  "background": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.642514"
+  },
+  "engineer": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:17.908227",
+    "originals": [
+      "enginer"
+    ]
+  },
+  "artificial": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:20.869540",
+    "originals": [
+      "artifical"
+    ]
+  },
+  "intelligence": {
+    "count": 1,
+    "last_used": "2025-10-25T18:21:20.979571",
+    "originals": [
+      "inteligence"
+    ]
+  }
+}

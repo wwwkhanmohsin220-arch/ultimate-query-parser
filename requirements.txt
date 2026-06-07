@@ -1,0 +1,26 @@
+# Core NLP and ML libraries
+sentence-transformers>=2.2.2
+spacy>=3.7.0
+transformers>=4.35.0
+torch>=2.0.0
+numpy>=1.24.0
+
+# Translation and language detection
+deep-translator>=1.11.0
+langdetect>=1.0.9
+
+# Spell checking and text processing
+pyspellchecker>=0.7.2
+num2words>=0.5.12
+jellyfish>=1.0.0
+
+# Entity parsing utilities
+dateparser>=1.1.8
+word2number>=0.5.1
+
+# Web API (optional - for n8n integration)
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# Utilities
+pathlib
